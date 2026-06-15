@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[oc]
+build/
+dist/
+*.egg-info/
+
+# Virtual environments
+.venv/
+venv/
+
+# Environment / secrets — never commit real credentials
+.env
+.env.*
+!.env.example
+
+# macOS
+.DS_Store
+
+# Generated crew output
+report.md

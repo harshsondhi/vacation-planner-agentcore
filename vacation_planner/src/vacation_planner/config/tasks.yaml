@@ -1,0 +1,26 @@
+research_task:
+  description: >-
+    Conduct thorough, comprehensive research about the travel destination {topic}. 
+    Uncover interesting cultural insights, historical significance, hidden gems, 
+    and highly relevant information to significantly enrich the travel experience. 
+    Focus on what makes this destination unique and exciting for travelers. If the
+    question is related to travel packages, use the get travel_package tool to find the best travel packages related to {topic}.
+  expected_output: >-
+    A comprehensive list containing exactly 15 highly detailed bullet points 
+    highlighting the most important, practical, and exciting facts about {topic}.
+    If the travel packages tool is used, include the relevant travel package information in the bullet points. Each bullet point should be concise yet packed with valuable information, providing travelers with a clear understanding of what to expect and look forward to when visiting {topic}.
+  agent: vacation_researcher
+
+reporting_task:
+  description: >-
+    Review the raw research findings provided by the vacation researcher and 
+    transform them into a highly detailed travel report about {topic}. Synthesize 
+    the facts into a cohesive narrative, ensuring the final guide is engaging, 
+    structured, and highly informative for anyone planning a visit.
+  expected_output: >-
+    A fully fledged, professionally structured report summarizing all key 
+    information about {topic}. The document must be formatted strictly in clean 
+    Markdown, containing proper headers, and absolutely must not use code block 
+    syntax (do not use triple backticks).
+  agent: itinerary_planner
+  output_file: report.md

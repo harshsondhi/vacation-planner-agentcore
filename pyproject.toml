@@ -1,0 +1,13 @@
+[project]
+name = "demo-app"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "crewai>=1.14.6",
+    "crewai-tools>=1.14.6",
+]
+
+[tool.uv]
+override-dependencies = ["lancedb==0.25.3", "onnxruntime==1.23.2"]
